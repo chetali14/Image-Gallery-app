@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Image Gallery</title>
+
+  <!-- Link CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Controls -->
+  <div class="top-controls">
+    <button id="darkModeBtn">Toggle Dark Mode</button>
+    <input type="text" id="searchBox" placeholder="Search images...">
+  </div>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('animal')">Animals</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <!-- Gallery Section -->
+  <div class="gallery-container">
+    <h1 class="gallery-title">Dark Image Gallery</h1>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item nature">
+        <img src="https://picsum.photos/id/1015/800/600" alt="Nature">
+        <div class="caption">Beautiful Nature</div>
+      </div>
+
+      <div class="gallery-item animal">
+        <img src="https://picsum.photos/id/1025/800/600" alt="Dog">
+        <div class="caption">Cute Dog</div>
+      </div>
+
+      <div class="gallery-item nature">
+        <img src="https://picsum.photos/id/1035/800/600" alt="Mountain">
+        <div class="caption">Mountain View</div>
+      </div>
+
+      <div class="gallery-item city">
+        <img src="https://picsum.photos/id/1043/800/600" alt="City">
+        <div class="caption">Modern City</div>
+      </div>
+
+      <div class="gallery-item nature">
+        <img src="https://picsum.photos/id/1050/800/600" alt="Forest">
+        <div class="caption">Green Forest</div>
+      </div>
+
+      <div class="gallery-item city">
+        <img src="https://picsum.photos/id/1062/800/600" alt="Buildings">
+        <div class="caption">Urban Buildings</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Lightbox Popup -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" id="lightboxImg">
+  </div>
+
+  <!-- Link JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
